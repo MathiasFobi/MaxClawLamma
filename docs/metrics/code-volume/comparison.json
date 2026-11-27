@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T10:50:20.572Z",
+  "generatedAt": "2026-11-27T10:48:50.525Z",
   "base": {
     "name": "nextclaw",
     "projectRoot": "/home/runner/work/MaxClawLamma/MaxClawLamma",
@@ -73,17 +73,17 @@
       ]
     },
     "totals": {
-      "files": 44636,
-      "totalLines": 9958142,
-      "blankLines": 493223,
-      "commentLines": 210252,
-      "codeLines": 9254667
+      "files": 44728,
+      "totalLines": 9981200,
+      "blankLines": 494227,
+      "commentLines": 210997,
+      "codeLines": 9275976
     }
   },
   "comparison": {
-    "baseMinusBenchmarkLines": -9218925,
+    "baseMinusBenchmarkLines": -9240234,
     "basePercentOfBenchmark": 0.39,
-    "benchmarkMultipleOfBase": 258.93,
+    "benchmarkMultipleOfBase": 259.53,
     "baseIsLighterByPercent": 99.61
   }
 }
